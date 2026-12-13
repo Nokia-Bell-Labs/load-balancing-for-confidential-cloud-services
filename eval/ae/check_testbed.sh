@@ -1,7 +1,7 @@
 #!/bin/bash
 # © 2026 Nokia
-# Licensed under the BSD 3-Clause Clear License
-# SPDX-License-Identifier: BSD-3-Clause-Clear
+# Licensed under the Apache License 2.0
+# SPDX-License-Identifier: Apache-2.0
 
 # Pre-flight check for the artifact evaluation. It tests that this client VM can
 # reach everything that the experiments need. Run this first. Every other eval/ae

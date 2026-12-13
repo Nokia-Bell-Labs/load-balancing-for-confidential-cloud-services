@@ -1,7 +1,7 @@
 #!/bin/bash
 # © 2026 Nokia
-# Licensed under the BSD 3-Clause Clear License
-# SPDX-License-Identifier: BSD-3-Clause-Clear
+# Licensed under the Apache License 2.0
+# SPDX-License-Identifier: Apache-2.0
 
 # Fig. 7(a), web browsing: page-load time of a confidential web app. The browser
 # is a stock Firefox with the Janus extension. Settings: 40 ms RTT, n=30 after 3 warm-ups.

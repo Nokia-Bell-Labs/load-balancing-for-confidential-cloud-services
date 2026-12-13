@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # © 2026 Nokia
-# Licensed under the BSD 3-Clause Clear License
-# SPDX-License-Identifier: BSD-3-Clause-Clear
+# Licensed under the Apache License 2.0
+# SPDX-License-Identifier: Apache-2.0
 
 """One entry point for the artifact evaluation. It wraps the per-claim scripts.
 

@@ -1,7 +1,7 @@
 #!/bin/bash
 # © 2026 Nokia
-# Licensed under the BSD 3-Clause Clear License
-# SPDX-License-Identifier: BSD-3-Clause-Clear
+# Licensed under the Apache License 2.0
+# SPDX-License-Identifier: Apache-2.0
 
 # Run the artifact evaluation from YOUR laptop. This script drives eval/ae/ae.py on the
 # client VM over SSH and copies the results back. The run is detached, so a dropped

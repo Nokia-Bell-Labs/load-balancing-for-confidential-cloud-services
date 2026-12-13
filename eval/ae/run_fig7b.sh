@@ -1,7 +1,7 @@
 #!/bin/bash
 # © 2026 Nokia
-# Licensed under the BSD 3-Clause Clear License
-# SPDX-License-Identifier: BSD-3-Clause-Clear
+# Licensed under the Apache License 2.0
+# SPDX-License-Identifier: Apache-2.0
 
 # Fig. 7(b), LLM inference: time to first token of Llama-3.1-8B. vLLM serves
 # the model on a confidential H100 CVM. Settings: 40 ms RTT, 50 ShareGPT prompts.

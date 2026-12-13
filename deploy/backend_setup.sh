@@ -1,7 +1,7 @@
 #!/bin/bash
 # © 2026 Nokia
-# Licensed under the BSD 3-Clause Clear License
-# SPDX-License-Identifier: BSD-3-Clause-Clear
+# Licensed under the Apache License 2.0
+# SPDX-License-Identifier: Apache-2.0
 
 # Set up and start a Janus backend on a SEV-SNP CVM (Ubuntu 22.04).  Idempotent.
 #   backend_setup.sh pool   capped backend + DC terminator :8443 (Fig. 6 pool member; Tables 1-2)

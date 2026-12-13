@@ -1,7 +1,7 @@
 #!/bin/bash
 # © 2024 Nokia
-# Licensed under the BSD 3-Clause Clear License
-# SPDX-License-Identifier: BSD-3-Clause-Clear
+# Licensed under the Apache License 2.0
+# SPDX-License-Identifier: Apache-2.0
 #
 # Host/VM dependency installer for Janus (Ubuntu 22.04 "jammy").
 # Installs everything needed to BUILD and RUN the system on a build host:

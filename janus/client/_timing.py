@@ -1,6 +1,6 @@
 # © 2026 Nokia
-# Licensed under the BSD 3-Clause Clear License
-# SPDX-License-Identifier: BSD-3-Clause-Clear
+# Licensed under the Apache License 2.0
+# SPDX-License-Identifier: Apache-2.0
 
 """Minimal phase timer for the reference client — records per-step latency into
 a caller-provided dict. Stdlib only, so the client carries no eval dependency.

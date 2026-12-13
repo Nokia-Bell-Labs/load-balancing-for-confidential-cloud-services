@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # © 2026 Nokia
-# Licensed under the BSD 3-Clause Clear License
-# SPDX-License-Identifier: BSD-3-Clause-Clear
+# Licensed under the Apache License 2.0
+# SPDX-License-Identifier: Apache-2.0
 
 # Fetch + build the SEV-SNP attestation toolchain the backend needs to produce
 # raw evidence. janus/common/snp_attestation.py shells out to:

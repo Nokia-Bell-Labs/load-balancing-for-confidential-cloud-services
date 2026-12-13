@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # © 2026 Nokia
-# Licensed under the BSD 3-Clause Clear License
-# SPDX-License-Identifier: BSD-3-Clause-Clear
+# Licensed under the Apache License 2.0
+# SPDX-License-Identifier: Apache-2.0
 
 # Fetch + build BoringSSL for dc_proxy: clone the pinned commit, apply the
 # RFC 9345 Delegated-Credential server patch, and build the static libs the

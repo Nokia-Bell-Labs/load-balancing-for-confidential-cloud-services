@@ -1,7 +1,7 @@
 #!/bin/bash
 # © 2026 Nokia
-# Licensed under the BSD 3-Clause Clear License
-# SPDX-License-Identifier: BSD-3-Clause-Clear
+# Licensed under the Apache License 2.0
+# SPDX-License-Identifier: Apache-2.0
 # Prepare an Azure SEV-SNP CVM (Ubuntu 22.04) for the OHTTP+KMS gateway and the
 # Oak server. Run this script on the CVM, in a clone of this repository.
 # You can run it again safely.

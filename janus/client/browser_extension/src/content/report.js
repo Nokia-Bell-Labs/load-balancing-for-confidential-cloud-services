@@ -1,6 +1,6 @@
 // © 2026 Nokia
-// Licensed under the BSD 3-Clause Clear License
-// SPDX-License-Identifier: BSD-3-Clause-Clear
+// Licensed under the Apache License 2.0
+// SPDX-License-Identifier: Apache-2.0
 
 /* Content script: surface the background's attestation verdict for this origin
  * onto the DOM so an automated client (the page-load bench) and tests can read it.

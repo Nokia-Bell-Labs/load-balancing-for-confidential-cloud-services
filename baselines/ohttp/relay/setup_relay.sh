@@ -1,7 +1,7 @@
 #!/bin/bash
 # © 2026 Nokia
-# Licensed under the BSD 3-Clause Clear License
-# SPDX-License-Identifier: BSD-3-Clause-Clear
+# Licensed under the Apache License 2.0
+# SPDX-License-Identifier: Apache-2.0
 # Runs ON the relay VM: install nginx if needed, make a self-signed TLS key (clients do not need to trust
 # the relay: OHTTP protects the content end to end), render nginx-relay.conf.template and (re)start it.
 #   setup_relay.sh <service_host> [lb_port 6039] [kms_port 6038] [relay_port 7039] [forward_path /forward/ohttp]

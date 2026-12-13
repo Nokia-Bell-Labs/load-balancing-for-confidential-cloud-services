@@ -1,6 +1,6 @@
 # © 2026 Nokia
-# Licensed under the BSD 3-Clause Clear License
-# SPDX-License-Identifier: BSD-3-Clause-Clear
+# Licensed under the Apache License 2.0
+# SPDX-License-Identifier: Apache-2.0
 
 # OHTTP+KMS baseline — KMS base image: the Janus frontend image plus the
 # baseline package.  Build from the repository root:

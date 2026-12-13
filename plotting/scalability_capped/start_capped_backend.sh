@@ -1,7 +1,7 @@
 #!/bin/bash
 # © 2026 Nokia
-# Licensed under the BSD 3-Clause Clear License
-# SPDX-License-Identifier: BSD-3-Clause-Clear
+# Licensed under the Apache License 2.0
+# SPDX-License-Identifier: Apache-2.0
 
 # Bring up one capped scalability backend on a cTLS-backend-* CVM.
 #   start_capped_backend.sh <my_ip> <frontend_url> [service_ms] [max_inflight]

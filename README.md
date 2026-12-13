@@ -1,7 +1,7 @@
 <!--
   © 2026 Nokia
-  Licensed under the BSD 3-Clause Clear License
-  SPDX-License-Identifier: BSD-3-Clause-Clear
+  Licensed under the Apache License 2.0
+  SPDX-License-Identifier: Apache-2.0
 -->
 
 # Janus: Practical Load Balancing for Confidential Cloud Services
@@ -463,5 +463,5 @@ If you use Janus in your work, please cite the paper:
 
 ## License
 
-BSD 3-Clause Clear License, Copyright (c) 2026 Nokia Bell Labs (`LICENSE`).
+Apache License 2.0, Copyright (c) 2026 Nokia Bell Labs (`LICENSE`).
 Third-party components keep their own licenses.

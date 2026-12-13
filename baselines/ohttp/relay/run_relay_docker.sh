@@ -1,7 +1,7 @@
 #!/bin/bash
 # © 2026 Nokia
-# Licensed under the BSD 3-Clause Clear License
-# SPDX-License-Identifier: BSD-3-Clause-Clear
+# Licensed under the Apache License 2.0
+# SPDX-License-Identifier: Apache-2.0
 # Same relay as setup_relay.sh, but in an nginx container on a host without nginx (host network).
 #   run_relay_docker.sh <service_host> [lb_port 6039] [kms_port 6038] [relay_port 7039] [forward_path /forward/ohttp]
 set -e

@@ -1,7 +1,7 @@
 <!--
   © 2026 Nokia
-  Licensed under the BSD 3-Clause Clear License
-  SPDX-License-Identifier: BSD-3-Clause-Clear
+  Licensed under the Apache License 2.0
+  SPDX-License-Identifier: Apache-2.0
 -->
 
 # Artifact appendix: Janus (ACM SIGOPS ATC '26)
@@ -41,7 +41,7 @@ cover these two baselines. The scripts in `eval/ae/` do not run them.
 
 ## Badges sought
 
-- **Available**: this public repository, under the BSD 3-Clause Clear License
+- **Available**: this public repository, under the Apache License 2.0
   (Nokia Bell Labs). The artifact evaluation used tag `atc26-ae` (commit
   `d24c762`). The Zenodo deposit, with a DOI, holds the final version of
   `main`.
